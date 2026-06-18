@@ -32,6 +32,7 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
+    display: block;
 }
 
 #heroCarousel .carousel-caption{
@@ -40,10 +41,12 @@
     left: 6%;
     transform: translateY(-50%);
     text-align: left;
+    width: min(520px, calc(100% - 40px));
     max-width: 520px;
     padding: 30px;
     border-radius: 18px;
     color: #0f172a;
+    
 }
 
 #heroCarousel .carousel-caption h4{
@@ -79,23 +82,45 @@
 
 @media (max-width: 768px) {
     #heroCarousel .carousel-item{
-        min-height: 420px;
+        height: auto;
+        min-height: 0;
+        padding-bottom: 20px;
+    }
+
+    #heroCarousel .carousel-item img{
+        height: auto;
     }
 
     #heroCarousel .carousel-caption{
         position: static;
         transform: none;
-        margin: 24px;
-        max-width: calc(100% - 48px);
-        background: rgba(255,255,255,0.96);
+        margin: 16px auto;
+        width: auto;
+        max-width: 92%;
+        text-align: center;
+        background: rgba(255,255,255,0.95);
+        padding: 18px;
+        border-radius: 16px;
+        box-sizing: border-box;
     }
 
     #heroCarousel .carousel-caption h1{
-        font-size: 2.5rem;
+        font-size: 2rem;
+        line-height: 1.1;
     }
 
     #heroCarousel .carousel-caption h2{
-        font-size: 2rem;
+        font-size: 1.6rem;
+    }
+
+    #heroCarousel .carousel-caption p{
+        font-size: 0.95rem;
+        margin-bottom: 16px;
+    }
+
+    #heroCarousel .carousel-caption button{
+        width: 100%;
+        max-width: 240px;
     }
 }
 
